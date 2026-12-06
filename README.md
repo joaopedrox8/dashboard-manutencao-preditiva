@@ -2,7 +2,7 @@
 
 Projeto de análise de dados e Business Intelligence sobre falhas de máquinas, com o dataset público **AI4I 2020 Predictive Maintenance** (UCI Machine Learning Repository). A trilha completa é: **Python (Pandas) → SQL Server (T-SQL) → Power BI**.
 
-![Dashboard](powerbi/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Objetivo
 
